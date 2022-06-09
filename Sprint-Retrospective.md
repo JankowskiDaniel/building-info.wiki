@@ -1,5 +1,4 @@
-
-**What as a team would we like to start doing? **
+**What as a team would we like to start doing?**
 I think we should start encouraging Mateusz to work harder. 
 Try to organize our github repository better.
 
